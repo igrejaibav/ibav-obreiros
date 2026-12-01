@@ -1,3 +1,1 @@
-IBAV Obreiros Web v0.2
-
-Requer API v0.3.0. Painel de leitura, agenda recorrente, lista de obreiros e emissão de PIN. Demais menus são placeholders. Sem alteração de banco.
+IBAV Obreiros Web v0.3 — requer API v0.4. Cadastro, edição, filtro e ativação de obreiros. Publicar na raiz do repositório. Desativação revoga o acesso; reativação exige novo PIN.
