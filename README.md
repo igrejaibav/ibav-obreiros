@@ -1,2 +1,2 @@
-# ibav-obreiros
-Plataforma de gestão do ministério de obreiros da IBAV
+# IBAV Obreiros — interface de testes v0.1
+Publique os arquivos na raiz do repositório ibav-obreiros (não a pasta externa). GitHub Pages: Deploy from a branch, main, /(root). API v0.2 necessária. Login Google usa popup e sessão apenas em memória. Obreiro usa sessão local opcional; sessão provisória não é persistida. Não há PWA, escalas, notificações ou gerenciamento completo de administradores. Não distribua credenciais até os testes e revisão de segurança. Nenhum PIN ou segredo de servidor neste pacote.
