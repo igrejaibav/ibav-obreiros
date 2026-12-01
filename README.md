@@ -1,1 +1,1 @@
-IBAV Obreiros Web v0.3 — requer API v0.4. Cadastro, edição, filtro e ativação de obreiros. Publicar na raiz do repositório. Desativação revoga o acesso; reativação exige novo PIN.
+Web v0.4 / API v0.5. Gerenciamento de administradores e revogação de sessões. Atualize Code.gs e crie Acessos.gs. Execute testarApiIBAV e testarAcessosIBAV antes de implantar.
