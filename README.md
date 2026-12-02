@@ -12,3 +12,11 @@ Histórico administrativo somente leitura, API 0.9. Filtros por período, ação
 
 ## Web v0.9 — Etapa 6.3
 Requer API v0.12. Prévia e gravação de rascunhos, consulta por período. Não publica nem edita escalas.
+
+## Web v0.10 — Etapa 6.4
+Editar atribuições de rascunho, consultar elegíveis e motivos de bloqueio, liberar vagas e cancelar rascunhos. Requer API v0.13.
+
+Web v0.11: validação de rascunhos, API v0.14. Testes funcionais na etapa 6.8.
+
+## Web v0.13 — Etapas 6.6 a 6.8
+Requer API v0.16. Publicação mediante validação atual, confirmação de avisos e revisão assinada. Revisões mantêm a versão anterior publicada até a substituição. Impressão em página A4, com opção Salvar como PDF do navegador; não envia arquivos ao Drive. Testes funcionais pendentes.
