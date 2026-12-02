@@ -31,3 +31,6 @@ Impressão com cores por tipo de culto, incluindo a coluna da Santa Ceia na tabe
 
 ## Web v0.16 — Área do obreiro
 Requer API v0.18. Tela inicial com próxima escala, próximas atribuições, consulta de versões publicadas por período, impressão compacta colorida, atualização manual e situação das próprias solicitações. Atalhos de troca e indisponibilidade informam que a etapa 8 ainda não está disponível. Sem dependência de notificações. Testar login, sessão, consulta e logout no ambiente publicado. Os testes locais de interface foram limitados à sintaxe e aos IDs HTML; Chromium bloqueou a navegação local.
+
+## Web v0.17 — Etapa 8
+Requer API v0.19. Interface cumulativa. Indisponibilidades, ausências, substituições e trocas; administração e confirmação dos avisos antes de publicar revisões. Contorno dos títulos focados programaticamente removido; foco dos controles preservado. Atualize as escalas manualmente para consultar solicitações novas. Notificações push ainda não disponíveis.
