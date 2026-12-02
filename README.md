@@ -9,3 +9,6 @@ Requer API 0.8. Configurações das nove regras existentes; validação administ
 
 ## Web 0.8
 Histórico administrativo somente leitura, API 0.9. Filtros por período, ação e entidade; 25 registros por página. Detalhes projetados no servidor, sem credenciais. Horário de Brasília.
+
+## Web v0.9 — Etapa 6.3
+Requer API v0.12. Prévia e gravação de rascunhos, consulta por período. Não publica nem edita escalas.
