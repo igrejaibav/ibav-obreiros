@@ -3,3 +3,6 @@ Requer API v0.6. Inclui funções e habilitações individuais. Novas funções 
 
 ## Web 0.6
 Requer API 0.7. Calendário: modelos semanais, duração obrigatória, demandas por tipo, geração de período (até 93 dias), eventos especiais, edição e cancelamento sem atribuições. Cultos gerados preservam quantidades próprias. Não suporta cultos atravessando meia-noite. Não gera escalas.
+
+## Web 0.7
+Requer API 0.8. Configurações das nove regras existentes; validação administrativa, comparação com valores anteriores e histórico. O gerador e os módulos de trocas e indisponibilidades ainda não estão implementados. Duração sugerida de 120 minutos em modelos sem duração, salva somente mediante ação do administrador.
