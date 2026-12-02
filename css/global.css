@@ -5,3 +5,4 @@
 .workerActions{display:flex;flex-wrap:wrap;gap:8px}.workerActions button{flex:1;min-width:120px}#workerEditor{margin:16px 0}#workerEditor select{width:100%}
 .qualification{background:#fff;border:1px solid #d9e9e1;border-radius:10px;padding:10px;margin:8px 0}.qualification input{flex:none}.qualification span{overflow-wrap:anywhere}#roleEditor{margin:16px 0}
 .calQuantity{display:grid;grid-template-columns:minmax(0,1fr) 95px;align-items:center;gap:12px;background:white;padding:10px;border-radius:10px;border:1px solid #d9e9e1}.calQuantity input{padding:8px}#calAgenda form label{margin:6px 0}#calEditor input[type=date],#calEditor input[type=time]{min-width:0}
+.historyJson{white-space:pre-wrap;overflow-wrap:anywhere;font-size:0.85rem;max-height:20rem;overflow:auto;background:#F7FAF8;padding:.75rem;border-radius:.5rem}.dataRow details summary{cursor:pointer;min-height:48px;padding:12px 0;color:#245C4B;font-weight:600}

@@ -6,3 +6,6 @@ Requer API 0.7. Calendário: modelos semanais, duração obrigatória, demandas 
 
 ## Web 0.7
 Requer API 0.8. Configurações das nove regras existentes; validação administrativa, comparação com valores anteriores e histórico. O gerador e os módulos de trocas e indisponibilidades ainda não estão implementados. Duração sugerida de 120 minutos em modelos sem duração, salva somente mediante ação do administrador.
+
+## Web 0.8
+Histórico administrativo somente leitura, API 0.9. Filtros por período, ação e entidade; 25 registros por página. Detalhes projetados no servidor, sem credenciais. Horário de Brasília.
