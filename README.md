@@ -25,3 +25,6 @@ Requer API v0.16. Publicação mediante validação atual, confirmação de avis
 - Acesso administrativo com persistência na sessão da aba e revalidação de autorização ao recarregar. Faça login novamente após instalar a atualização.
 - Escalas: botões compactos, cores por tipo de culto, alterações locais acumuladas com um único salvamento (até 100), alerta ao sair com alterações pendentes. Alterações não salvas não sobrevivem ao recarregamento confirmado.
 - PDF: impressão A4 paisagem, funções nas linhas e datas nas colunas, seções para domingos, quartas, ceia e eventos especiais; períodos longos podem ocupar mais páginas.
+
+## Web v0.15
+Impressão com cores por tipo de culto, incluindo a coluna da Santa Ceia na tabela de domingos. API v0.17 preservada.
