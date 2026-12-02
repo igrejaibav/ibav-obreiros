@@ -28,3 +28,6 @@ Requer API v0.16. Publicação mediante validação atual, confirmação de avis
 
 ## Web v0.15
 Impressão com cores por tipo de culto, incluindo a coluna da Santa Ceia na tabela de domingos. API v0.17 preservada.
+
+## Web v0.16 — Área do obreiro
+Requer API v0.18. Tela inicial com próxima escala, próximas atribuições, consulta de versões publicadas por período, impressão compacta colorida, atualização manual e situação das próprias solicitações. Atalhos de troca e indisponibilidade informam que a etapa 8 ainda não está disponível. Sem dependência de notificações. Testar login, sessão, consulta e logout no ambiente publicado. Os testes locais de interface foram limitados à sintaxe e aos IDs HTML; Chromium bloqueou a navegação local.
