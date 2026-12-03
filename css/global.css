@@ -16,3 +16,5 @@ h1[tabindex="-1"]:focus-visible,h2[tabindex="-1"]:focus-visible{outline:none}
 .novBadge{display:inline-flex;align-items:center;justify-content:center;min-width:26px;height:26px;padding:0 6px;margin-left:8px;border-radius:999px;background:#245c4b;color:white;font-size:14px;font-weight:700;vertical-align:middle;line-height:1;flex-shrink:0} .memberNav button:not(.secondary) .novBadge{background:white;color:#245c4b}
 
 .brandLogo{width:48px;height:48px;border-radius:10px;object-fit:contain;flex:none}.brandName{font-weight:750}
+
+header .brandLogo{display:block;width:54px;height:54px;flex:0 0 54px;object-fit:contain;border-radius:10px}header .brandName{font-size:1.15rem;line-height:1.2}@media(max-width:400px){header .brandLogo{width:44px;height:44px;flex-basis:44px}}
