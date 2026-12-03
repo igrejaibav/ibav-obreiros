@@ -1,0 +1,11 @@
+IBAV OBREIROS — HOMOLOGAÇÃO 1.0.0
+Usar contas de teste; não criar comunicados de teste para todos sem autorização.
+[ ] Android Chrome: login, senha inicial, manter conectado, sair, escala, troca, indisponibilidade, comunicados, push e destino.
+[ ] iPhone Safari: mesmas operações, instalar na tela inicial, conceder permissão e receber push em segundo plano.
+[ ] Computador Chrome/Edge: administrador Google, cadastros, habilitações, calendário, prévia, salvar rascunho, revisão, publicação, impressão/PDF, aprovação de troca, histórico e regras.
+[ ] Telas de 320/360/390/768/1366 px: sem corte de campos, navegação e nomes longos, logo e favicon, foco por teclado.
+[ ] Conferir menu e contadores, leitura e pendências, atualização sem duplicação de ações.
+[ ] Sessão revogada deixa de autorizar consultas, obreiro não acessa funções de administrador, conta Google não autorizada é recusada.
+[ ] Manutenção: conferir dois acionadores, simulação e retenção; validar backup, limpeza de dados antigos e recuperação em cópia isolada.
+[ ] Verificar mensagens em conexão lenta; conferir resultado antes de repetir gravações.
+[ ] Registrar resultados, versão e dispositivo sem senhas, tokens ou chaves.
