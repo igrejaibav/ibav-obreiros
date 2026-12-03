@@ -5,3 +5,5 @@ importScripts('https://www.gstatic.com/firebasejs/12.6.0/firebase-app-compat.js'
 importScripts('https://www.gstatic.com/firebasejs/12.6.0/firebase-messaging-compat.js');
 firebase.initializeApp({apiKey:'AIzaSyBqmlTL0yVvbs6p9fCbYvxNnLnFga8M9Dg',authDomain:'ibav-obreiros.firebaseapp.com',projectId:'ibav-obreiros',storageBucket:'ibav-obreiros.firebasestorage.app',messagingSenderId:'125065186233',appId:'1:125065186233:web:5516bdf11809b5ae1a0468'});
 firebase.messaging();
+
+// v0.18.2: os ícones e o conteúdo de segundo plano são fornecidos pelo payload FCM.

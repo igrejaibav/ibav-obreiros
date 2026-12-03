@@ -14,3 +14,5 @@ h1[tabindex="-1"]:focus-visible,h2[tabindex="-1"]:focus-visible{outline:none}
 #pendingPage .dataRow,#memberContent .dataRow{margin-block:12px;overflow-wrap:anywhere}
 #pendingPage select,#memberContent select{max-width:100%}
 .novBadge{display:inline-flex;align-items:center;justify-content:center;min-width:26px;height:26px;padding:0 6px;margin-left:8px;border-radius:999px;background:#245c4b;color:white;font-size:14px;font-weight:700;vertical-align:middle;line-height:1;flex-shrink:0} .memberNav button:not(.secondary) .novBadge{background:white;color:#245c4b}
+
+.brandLogo{width:48px;height:48px;border-radius:10px;object-fit:contain;flex:none}.brandName{font-weight:750}
