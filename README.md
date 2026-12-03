@@ -34,3 +34,6 @@ Requer API v0.18. Tela inicial com próxima escala, próximas atribuições, con
 
 ## Web v0.17 — Etapa 8
 Requer API v0.19. Interface cumulativa. Indisponibilidades, ausências, substituições e trocas; administração e confirmação dos avisos antes de publicar revisões. Contorno dos títulos focados programaticamente removido; foco dos controles preservado. Atualize as escalas manualmente para consultar solicitações novas. Notificações push ainda não disponíveis.
+
+## Web 0.18.1 — Etapa 9 consolidada
+Requer API 0.20.1. Publicar todos os arquivos, inclusive manifesto, service worker e ícones. Sem central interna; contadores por seção, leitura ao consultar e pendências até resolução. Comunicados em menu próprio. Push com link por categoria; depende de configuração VAPID pública e credenciais privadas no Apps Script. Nenhum cache offline de dados pessoais. Testar dispositivos reais.
